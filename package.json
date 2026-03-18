@@ -1,0 +1,20 @@
+{
+  "name": "ac-task-manager-api",
+  "version": "1.0.0",
+  "description": "Task Manager API — Claude Code project structure example with Next.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node tools/scripts/seed-api.js",
+    "health": "node tools/scripts/health-check.js"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
